@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CH4MZY KING Scam Shield - Is This a Scam?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f7f3ea;color:#111;line-height:1.5}
+.wrap{max-width:720px;margin:auto;padding:20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:6px 0 24px;font-weight:900;letter-spacing:.5px}
+.tape{display:inline-block;background:#ffe36e;padding:2px 10px;transform:rotate(-1deg);border-radius:3px}
+h1{font-size:44px;line-height:.95;margin:10px 0}h2{font-size:28px;margin:36px 0 10px}
+p{color:#333}.card{background:#fff;border:1px solid #e5ddd0;border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 8px 24px rgba(0,0,0,.06)}
+textarea,input{width:100%;padding:14px;border:1px solid #ccc;border-radius:12px;font-size:16px;margin:8px 0}
+.btn{display:block;text-align:center;background:#111;color:#fff;text-decoration:none;border:0;width:100%;padding:16px;border-radius:999px;font-weight:800;font-size:17px;cursor:pointer}
+.btn.light{background:#fff;color:#111;border:2px solid #111}
+.price{font-size:34px;font-weight:900}.small{font-size:14px;color:#666}
+.grid{display:grid;gap:12px}@media(min-width:640px){.grid{grid-template-columns:1fr 1fr 1fr}h1{font-size:64px}}
+#result{display:none}
+</style></head><body><div class="wrap">
+<header><div>CH4MZY KING</div><div class="tape">SCAM SHIELD</div></header>
+
+<p class="tape">Check before you click.</p>
+<h1>Is this a scam?</h1>
+<p>Paste a suspicious text, link, call script, or Marketplace seller message. Get a clear answer in plain English.</p>
+<p class="small">No app download. No account for the free check. Never send passwords or codes.</p>
+
+<div class="card" id="check">
+<h2 style="margin-top:0">Free Quick Check</h2>
+<textarea id="msg" rows="5" placeholder="Paste the message or link here..."></textarea>
+<input id="contact" placeholder="Email or phone for your full result">
+<button class="btn" onclick="check()">Start Free Check</button>
+<div id="result" class="card"></div>
+</div>
+
+<h2>How it works</h2>
+<div class="card"><b>1. Paste it</b><br>Text, link, screenshot description, or seller message.</div>
+<div class="card"><b>2. We flag red flags</b><br>Urgency, fake links, gift cards, codes, too-good prices.</div>
+<div class="card"><b>3. You get next steps</b><br>Block, report, verify, or safely continue.</div>
+
+<h2>Common scams we check</h2>
+<div class="card">Marketplace sellers &bull; Fake delivery texts &bull; Bank alerts &bull; Job offers &bull; Crypto &bull; Family emergency messages</div>
+
+<h2>Pricing</h2>
+<div class="grid">
+<div class="card"><div class="price">Free</div><b>Quick Check</b><p>Instant red-flag scan.</p><a class="btn light" href="#check">Check Now</a></div>
+<div class="card"><div class="price">$9</div><b>Deep Review</b><p>Manual review within 24 hours.</p><a class="btn" href="#check">Get Deep Review</a></div>
+<div class="card"><div class="price">$25</div><b>Family Setup</b><p>Help protect parents/grandparents.</p><a class="btn light" href="#check">Book Setup</a></div>
+</div>
+<p class="small">Payment links coming next: Stripe / Cash App / Venmo business.</p>
+
+<h2>Plain English. No scare tactics.</h2>
+<div class="card">Real-person help for real messages. If we are not sure, we will say so and tell you how to verify safely.</div>
+
+<h2>FAQ</h2>
+<div class="card"><b>Do you need my password?</b><br>Never. Anyone asking for that is a red flag.</div>
+<div class="card"><b>How fast is Deep Review?</b><br>Within 24 hours.</div>
+
+<a class="btn" href="#check">Check Something Suspicious</a>
+<p class="small" style="margin-top:24px">CH4MZY KING Scam Shield. Education and review service, not a bank, police, or emergency service. If money was sent, contact your bank immediately.</p>
+</div>
+<script>
+function check(){
+ const t=document.getElementById('msg').value.toLowerCase();
+ const flags=[];
+ if(/urgent|immediately|act now|expires|locked|suspended/.test(t))flags.push('Urgency / pressure');
+ if(/gift card|wire|zelle|cash app|venmo|crypto|bitcoin/.test(t))flags.push('Unusual payment request');
+ if(/code|password|pin|verify your account/.test(t))flags.push('Asking for code/password');
+ if(/http|bit\.ly|tinyurl|\.top|\.xyz/.test(t))flags.push('Suspicious link');
+ if(/too good|free money|winner|prize/.test(t))flags.push('Too-good-to-be-true offer');
+ const r=document.getElementById('result');r.style.display='block';
+ r.innerHTML=flags.length?'<b>Red flags found:</b><br>'+flags.join('<br>')+'<br><br>Do not click or pay yet. Want a manual Deep Review for $9?':'<b>No obvious red flags in this quick scan.</b><br>That does not guarantee it is safe. Want a manual Deep Review for $9?';
+ r.innerHTML+='<br><br><b>Share this with someone who needs it.</b>';
+}
+</script></body></html>
